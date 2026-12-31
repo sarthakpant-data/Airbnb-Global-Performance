@@ -1,19 +1,50 @@
-@'
 # Global Airbnb Performance Dashboard
 
-## Project Overview
+An interactive Power BI dashboard exploring Airbnb listings, pricing, ratings, and review activity across 10 cities.
 
-The Global Airbnb Performance Dashboard is an interactive Power BI project built with Airbnb listings and review data across 10 major cities. It explores listing and host distribution, pricing, property and room types, ratings, and review activity.
+## Overview
 
-## Project Objective
+This project analyzes the Airbnb Listings & Reviews dataset from Maven Analytics. The dashboard brings listing, host, pricing, rating, and review data together to help explore marketplace patterns across cities and room types.
 
-The dashboard helps explore questions such as:
+It includes **279,712 listings**, **182,024 hosts**, **144 property types**, and **5.37 million reviews** across **10 cities**.
 
-- Which cities have the most listings?
-- How do prices vary by city, property type, and room type?
-- How do ratings compare across cities?
-- What patterns appear in Airbnb reviews over time?
-- How are listings and hosts distributed across the cities?
+## Dashboard Preview
+
+![Dashboard overview](Images/overview.png)
+
+## Dashboard Pages
+
+### Overview
+
+Summarizes listing, city, host, property type, and review counts. The page also explores listing growth over time and compares listing activity across room types.
+
+### Market Share and Ratings
+
+Compares listing distribution and host status by city, shows average prices by room type, and summarizes overall guest ratings.
+
+![Market share and overall ratings](Images/market-share-and-overall-ratings.png)
+
+### Detailed Ratings
+
+Compares guest scores for accuracy, cleanliness, communication, location, and value across cities.
+
+![Detailed ratings by city](Images/detailed-ratings.png)
+
+### Reviews, Seasonality, and Trust
+
+Explores review frequency and monthly review patterns, alongside host identity verification and profile photo indicators.
+
+![Reviews, seasonality, and trust](Images/reviews-seasonality-and-trust.png)
+
+## Selected Insights
+
+- Paris, New York, and Sydney together account for about 48% of listings.
+- Hotel rooms have the highest average price among the room types shown; private rooms have the lowest.
+- Mexico City and Rio de Janeiro have the highest overall ratings in the dashboard comparison, while Hong Kong and Istanbul are among the lowest.
+- Most reviewers left only one review; the dashboard shows 98.8% left three reviews or fewer.
+- The dashboard’s trust view shows 66.9% of hosts as both identity verified and having a profile picture.
+
+These figures are based on the dashboard’s current filters and calculations.
 
 ## Tools and Skills
 
@@ -21,31 +52,19 @@ The dashboard helps explore questions such as:
 - Power Query
 - DAX
 - Data modeling
-- Data visualization
+- Data visualization and dashboard design
 
 ## Dataset
 
-**Source:** [Maven Analytics Data Playground](https://mavenanalytics.io/data-playground/airbnb-listings-reviews)
+**Source:** [Maven Analytics Data Playground — Airbnb Listings & Reviews](https://mavenanalytics.io/data-playground/airbnb-listings-reviews)
 
-The dataset covers Airbnb listings and historical reviews across 10 major cities. The repository includes the CSV files and their data dictionaries in `Airbnb Data/`.
+The repository’s `Airbnb Data/` folder contains the listing and review CSVs, plus their data dictionaries. The large CSV files and Power BI report are tracked with Git LFS.
 
-- `Listings.csv` — listing details
-- `Reviews.csv` — historical review records
-- `Listings_data_dictionary.csv` — listing field descriptions
-- `Reviews_data_dictionary.csv` — review field descriptions
+## Open the Report
 
-The listings and reviews CSVs are stored using Git LFS.
-
-## Dashboard
-
-Open `Airbnb Dashboard.pbix` in Microsoft Power BI Desktop.
-
-The report explores:
-
-- Listing, host, and price summaries
-- Property and room type comparisons
-- City-level performance
-- Ratings and review trends
+1. Install [Power BI Desktop](https://powerbi.microsoft.com/desktop/).
+2. Clone the repository with Git LFS installed.
+3. Open `Airbnb Dashboard.pbix` in Power BI Desktop.
 
 ## Repository Structure
 
@@ -57,7 +76,12 @@ AirBNB/
 │   ├── Reviews.csv
 │   └── Reviews_data_dictionary.csv
 ├── Airbnb Logos/
-│   └── Dashboard visual assets
+├── Images/
 ├── Airbnb Dashboard.pbix
 ├── .gitattributes
 └── README.md
+```
+
+## Acknowledgements
+
+Thanks to Maven Analytics for providing the Airbnb Listings & Reviews dataset.
