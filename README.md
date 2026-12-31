@@ -10,7 +10,7 @@ It includes **279,712 listings**, **182,024 hosts**, **144 property types**, and
 
 ## Dashboard Preview
 
-![Dashboard overview](Images/Dashboard_Overview.png)
+![Dashboard overview](Images/Dashboard_Overview.PNG)
 
 ## Dashboard Pages
 
@@ -22,19 +22,19 @@ Summarizes listing, city, host, property type, and review counts. The page also 
 
 Compares listing distribution and host status by city, shows average prices by room type, and summarizes overall guest ratings.
 
-![Market share and overall ratings](Overall_Rating.png)
+![Market share and overall ratings](Overall_Rating.PNG)
 
 ### Detailed Ratings
 
 Compares guest scores for accuracy, cleanliness, communication, location, and value across cities.
 
-![Detailed ratings by city](Images/Detailed_Rating.png)
+![Detailed ratings by city](Images/Detailed_Rating.PNG)
 
 ### Reviews, Seasonality, and Trust
 
 Explores review frequency and monthly review patterns, alongside host identity verification and profile photo indicators.
 
-![Reviews, seasonality, and trust](Images/Reviews.png)
+![Reviews, seasonality, and trust](Images/Reviews.PNG)
 
 ## Selected Insights
 
