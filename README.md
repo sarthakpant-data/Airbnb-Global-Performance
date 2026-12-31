@@ -22,7 +22,7 @@ Summarizes listing, city, host, property type, and review counts. The page also 
 
 Compares listing distribution and host status by city, shows average prices by room type, and summarizes overall guest ratings.
 
-![Market share and overall ratings](Overall_Rating.PNG)
+![Market share and overall ratings](Images/Overall_Rating.PNG)
 
 ### Detailed Ratings
 
